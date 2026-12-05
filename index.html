@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Điều phối đào tạo | Chiến Thắng TG</title>
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#161c28;color:#fff;font:16px system-ui,sans-serif}
+main{margin:20px;padding:36px;background:#222b3c;border:1px solid #43506b;border-radius:18px;max-width:560px}
+strong{color:#ffd444}h1{margin:.3em 0}a{display:inline-block;margin-top:12px;background:#ffd444;color:#1b1c24;padding:12px 18px;border-radius:8px;font-weight:750;text-decoration:none}[hidden]{display:none}
+</style>
+<main><strong>CHIẾN THẮNG TG</strong><h1>Điều phối đào tạo</h1><p id="message">Liên kết điều phối đang được cấu hình.</p><a id="open" hidden>Mở phần mềm điều phối</a></main>
+<script>
+const webAppUrl = 'DAN_URL_APPS_SCRIPT_EXEC_TAI_DAY';
+if (/^https:\/\/script\.google\.com\/(?:a\/macros\/[^/]+\/|macros\/)s\/[A-Za-z0-9_-]+\/exec$/.test(webAppUrl)) {
+ document.querySelector('#open').href=webAppUrl;
+ document.querySelector('#open').hidden=false;
+ document.querySelector('#message').textContent='Đăng nhập bằng tài khoản Google được cấp quyền để xem và cập nhật phân công.';
+}
+</script>
+</html>
